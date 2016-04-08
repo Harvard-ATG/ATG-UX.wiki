@@ -1,4 +1,3 @@
-# Usability Testing - Task Worksheet
 ## Part I: Define the objectives of this study
 The primary goal of this initial user research is to learn about faculty's workflow when collecting, organizing and sharing academic material with students.
 
