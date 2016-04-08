@@ -23,3 +23,22 @@ __________
 ###### The order of the above tasks is such that if time allows only for the top 3 of 4 questions, most of the objectives of this study would be met.
 
 ###### It is not important if users cannot answer all the above questions. Follow up questions such as "If you had to share academic material with students, how would you like to do that?" may still lead to useful findings.
+
+__________
+
+## Team's brainstorming session
+### These notes shall not be shared with the user unless they have been listed in the above task list.
+* General
+  * Pedagogical use of images by students?
+* Work flow
+  * Current use of sharing material (what kind of material? PDF, Word) with students
+  * Do you need to bring images in Canvas first, and then assign them to collections or creating collections first, then add images in each collection?
+  * Need of categorizing or gathering this material in different groups for assignments, study groups, etc.
+  * Where do you gather the material? When do you categorize it?
+* Details
+  * What about images?
+  * Do you have any metadata in each image?
+  * How do you expect students to see all the metadata?
+* Info
+  * Currently, Flicr, create a comment
+  * Canvas separate images and files, images could be embedded on  page
