@@ -21,6 +21,6 @@ This first phase of user meetings are not necessarily focused on Media Manager. 
 
 __________
 
-The order of the above tasks is such that if time allows only for the top 3 of 4 questions, most of the objectives of this study would be met.
+###### The order of the above tasks is such that if time allows only for the top 3 of 4 questions, most of the objectives of this study would be met.
 
-It is not important if users cannot answer all the above questions. Follow up questions such as "If you had to share academic material with students, how would you like to do that?" may still lead to useful findings.
+###### It is not important if users cannot answer all the above questions. Follow up questions such as "If you had to share academic material with students, how would you like to do that?" may still lead to useful findings.
