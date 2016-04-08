@@ -5,3 +5,16 @@ The primary goal of this initial user research is to learn about faculty's workf
 Secondarily, the details of this academic material, whether it is Library material, PDF or Word, Canvas or external links, and more specifically (if applies) images.
 
 This first phase of user meetings are not necessarily focused on Media Manager. The next phase may involve user testing on Dev environment user interfaces, prototypes or screen captures.
+
+## Part II: Transform into Task Scenarios
+1. As you organize your course, do you need to share any academic material with students? (the answer may lead to the description of the type of academic material)
+1. How the sharing of above academic material benefits the learning experience of your students?
+1. How do you collect and organize this material and how do you expect your students to access it and to use it?
+1. Do you think that your current process of collecting and organizing academic material could be improved and how?
+1. Do you think that the current process for students to access and use academic material could be improved and how?
+1. (If this topic didn't come up yet)
+     Do you need or would you like to be able to of categorize or gather this material in different groups for assignments, study groups, etc.?
+     Where do you gather the academic material (hard drive? Dropbox? When do you categorize it?
+     Do you ever need to share images with students?
+     Do you have any metadata in each image?
+     How do you expect students to see all the metadata?
