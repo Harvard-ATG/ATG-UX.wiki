@@ -27,7 +27,7 @@ __________
 __________
 
 ## Team's brainstorming session
-### These notes shall not be shared with the user unless they have been listed in the above task list.
+###### These notes shall not be shared with the user unless they have been listed in the above task list.
 * General
   * Pedagogical use of images by students?
 * Work flow
