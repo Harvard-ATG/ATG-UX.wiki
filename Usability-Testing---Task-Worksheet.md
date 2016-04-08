@@ -13,8 +13,8 @@ This first phase of user meetings are not necessarily focused on Media Manager. 
 1. Do you think that your current process of collecting and organizing academic material could be improved and how?
 1. Do you think that the current process for students to access and use academic material could be improved and how?
 1. (If this topic didn't come up yet)
-     Do you need or would you like to be able to of categorize or gather this material in different groups for assignments, study groups, etc.?
-     Where do you gather the academic material (hard drive? Dropbox? When do you categorize it?
-     Do you ever need to share images with students?
-     Do you have any metadata in each image?
-     How do you expect students to see all the metadata?
+-Do you need or would you like to be able to of categorize or gather this material in different groups for assignments, study groups, etc.?
+-Where do you gather the academic material (hard drive? Dropbox? When do you categorize it?
+-Do you ever need to share images with students?
+-Do you have any metadata in each image?
+-How do you expect students to see all the metadata?
