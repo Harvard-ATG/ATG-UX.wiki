@@ -53,6 +53,6 @@ Although K and her colleagues (8 or so TAs, 70 or so students) don’t use image
 
 ### JQ, Assistant Technology Consultant, Divinity School
 JQ's role varies between Teaching Fellow, Teaching Assistant or Assistant Technology Consultant, depending on the needs of each term.
-Although the majority of academic material used in DIV classes is either public links or Reserve material, 
+Although the majority of academic material used in DIV classes is either links to online publications or Reserve material, J mentioned that there is a process under way to store images in a media bank, and the requirement to access and organize such material at the Canvas level.
 
 I’ll share details, wish list, etc. once I review the recording.
