@@ -42,3 +42,12 @@ __________
 * Info
   * Currently, Flicr, create a comment
   * Canvas separate images and files, images could be embedded on  page
+
+___________
+
+## Summary (more details to come)
+Thanks to Daniel, today I met KM, Lecturer on Applied Physics (FAS SEAS Oth), Faculty of Arts and Sciences (FAS).
+As the highlight of this discussion, K has to manage a great amount of academic material information, categorize it onto topics, and have different study groups of students accessing those categories (directories) and study the content of the files (Word, PDF) for their assignments.
+Although K and her colleagues (8 or so TAs, 70 or so students) don’t use images, they use a similar content (Java-based animated simulations), which they would love to view the same way Media Manager does with the images of the Image Library, rather than just provide links for students to access this material on external sites (often authored by other universities), by leaving Canvas altogether.
+
+I’ll share details, wish list, etc. once I review the recording.
