@@ -55,4 +55,9 @@ Although K and her colleagues (8 or so TAs, 70 or so students) don’t use image
 JQ's role varies between Teaching Fellow, Teaching Assistant or Assistant Technology Consultant, depending on the needs of each term.
 Although the majority of academic material used in DIV classes is either links to online publications or Reserve material, J mentioned that there is a process under way to store images in a media bank, and the requirement to access and organize such material at the Canvas level.
 
+### GP, Lecturer on History (FAS FCOR Hist-Oth)
+GP heavily relies on PDF documents, images and also videos. All this material is made available to students via public links but also GP's own material. Since most material is reused on following terms, GP keeps it organized in his hard drive and allow students to access it via either Canvas or Dropbox.
+Images are shown at weekly lectures or at twice per week seminars using Keynote, since it allows to easily add transparent color areas to images or similar effects.
+GP's classes would greatly benefit from annotation software, in order to foster students' feedback and dialogue among class and faculty. For instance, a student could either highlight a sentence of a PDF or an area of an image and add a comment. Other students could react to that comments and generate a dialogue. Ultimately GP would like to download those threads for review and archiving.
+
 I’ll share details, wish list, etc. once I review the recording.
